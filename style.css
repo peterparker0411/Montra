@@ -1,0 +1,16 @@
+:root{--bg:#171717;--card:#222;--in:#1a1a1a;--tx:#f4f4f2;--mu:#999;--g:linear-gradient(115deg,#d3dfcb,#eeefac 30%,#d3e0cf 55%,#d0d4ee)}
+:root.light{--bg:#f2f2ef;--card:#fff;--in:#ecece8;--tx:#171717;--mu:#666}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--tx);font:15px -apple-system,"SF Pro Text",Figtree,Roboto,sans-serif}
+main{max-width:480px;margin:auto;padding:0 14px calc(96px + env(safe-area-inset-bottom))}
+h1{font-weight:400;font-size:32px;padding:calc(28px + env(safe-area-inset-top)) 6px 16px}h2{font-weight:400;font-size:20px;margin:20px 6px 10px}
+.hero,.new{background:var(--g);color:#171717;border-radius:32px}.hero{margin:0 -14px;padding:0 20px 20px}
+.card{background:var(--card);border-radius:22px;padding:16px;margin-top:10px}.hero .card{background:#1b1b1b;color:#fff}
+.big{font-size:34px;text-align:right}.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;align-items:center}small{color:var(--mu);display:block}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.three button{text-align:left;border-radius:20px;background:var(--card);padding:14px 12px;line-height:1.5}.three i{display:block;text-align:right;font:24px/1 sans-serif;margin-bottom:8px}
+button,input,select{font:inherit;color:inherit;border:0;cursor:pointer}button{background:var(--in);border-radius:99px;padding:10px 16px;min-height:44px}
+.new{width:100%;text-align:left;border-radius:26px;padding:22px;font-size:20px}
+input,select{width:100%;background:var(--in);border-radius:14px;padding:12px;margin:4px 0 10px}
+.bar{height:14px;background:var(--in);border-radius:9px;overflow:hidden;margin:8px 0}.bar b{display:block;height:100%;background:var(--g);transition:width .6s}.bar.over b{background:#f08f9b}
+.cols{display:flex;gap:8px;align-items:flex-end}.cols div{flex:1;text-align:center;font-size:11px;min-width:0}.cols span{display:flex;height:100px;align-items:flex-end;background:var(--in);border-radius:12px;overflow:hidden;margin:4px 0}.cols b{width:100%;border-radius:12px 12px 0 0}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}nav a{flex:1;max-width:96px;text-align:center;color:var(--mu);text-decoration:none;font-size:11px;padding:8px 0;border-radius:16px}nav a.on{background:var(--in);color:var(--tx)}
+dialog{background:var(--card);color:var(--tx);border:0;border-radius:26px;padding:20px;width:min(440px,94vw)}dialog::backdrop{background:#000a}
